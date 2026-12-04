@@ -6,3 +6,7 @@ env/
 __pycache__/
 *.py[cod]
 *$py.class
+
+# LibreOffice / OpenOffice 
+.~lock.*#
+.fuse_hidden*
