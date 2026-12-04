@@ -25,3 +25,8 @@ and for decrypt
 ```bash
   python3 mad-day-v1-decrypt.py
 ```
+
+### FlowChart
+<p align="center">
+  <img src="images/FLOWCHART-v1.svg" alt="Flowchart v1" width="700" />
+</p>
