@@ -1,6 +1,6 @@
 # Mad-Day-V1
 <p align="center">
-  <img src="images/MadDAY.svg" alt="Flowchart v1" width="400" />
+  <img src="images/MadDAY.svg" alt="Flowchart v1" width="550" />
 </p>
 > [!IMPORTANT]
 > Mad Day v1 is a project intended for educational purposes. It does not provide cryptographic assurance.
