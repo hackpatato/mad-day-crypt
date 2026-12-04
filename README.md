@@ -17,8 +17,7 @@ Clone the project
 
 ```bash
   git clone https://github.com/hackpatato/mad-day-crypt.git
-  cd mad-day-crypt
-  cd source
+  cd mad-day-crypt/source/v1
   python3 mad-day-v1.py
 ```
 and for decrypt
