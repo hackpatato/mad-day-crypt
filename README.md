@@ -2,8 +2,8 @@
 <p align="center">
   <img src="images/MadDAY.svg" alt="Flowchart v1" width="600" />
 </p>
-> [!IMPORTANT]
-> Mad Day v1 is a project intended for educational purposes. It does not provide cryptographic assurance.
+> [!CAUTION]
+> Mad Day v1 is a project intended for educational purposes . > It does not provide cryptographic assurance.
 
 
 Mad Day is a cryptology project created for educational purposes. It is currently in version 1 (v1).
