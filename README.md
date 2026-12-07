@@ -1,4 +1,4 @@
-# Mad-Day-V1
+# Mad-Day-V2
 <p align="center">
   <img src="images/MadDAY.svg" alt="Flowchart v1" width="600" />
 </p>
