@@ -4,9 +4,9 @@
 </p>
 
 > [!CAUTION]
-> Mad Day v1 is a project intended for educational purposes . It does not provide cryptographic assurance.
+> Mad Day is a project intended for educational purposes . It does not provide cryptographic assurance.
 
-Mad Day is a cryptology project created for educational purposes. It is currently in version 1 (v1).
+Mad Day is a cryptology project created for educational purposes. It is currently in version 2 (v2).
 
 ## License
 
@@ -19,16 +19,12 @@ Clone the project
 
 ```bash
   git clone https://github.com/hackpatato/mad-day-crypt.git
-  cd mad-day-crypt/source/v1
-  python3 mad-day-v1.py
+  cd sources/v2
+  go run . 
 ```
-and for decrypt
 
-```bash
-  python3 mad-day-v1-decrypt.py
-```
 
 ### FlowChart
 <p align="center">
-  <img src="images/FLOWCHART-v1.svg" alt="Flowchart v1" width="700" />
+  <img src="images/FLOWCHART-V2.png" alt="Flowchart v2" width="700" />
 </p>
