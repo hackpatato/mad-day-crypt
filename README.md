@@ -26,5 +26,5 @@ Clone the project
 
 ### FlowChart
 <p align="center">
-  <img src="images/FLOWCHART-V2.png" alt="Flowchart v2" width="700" />
+  <img src="images/FLOWCHART-V2.svg" alt="Flowchart v2" width="700" />
 </p>
