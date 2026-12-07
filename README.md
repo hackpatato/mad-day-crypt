@@ -10,7 +10,7 @@ Mad Day is a cryptology project created for educational purposes. It is currentl
 
 ## License
 
-[![GPLv3 License](https://img.shields.io/badge/License-GPL%20v3-yellow.svg)](https://opensource.org/licenses/)
+[![GPLv3 License](https://img.shields.io/badge/License-AFL3%20v3-yellow.svg)](https://opensource.org/licenses/)
 
 
 ## Run Locally
