@@ -6,7 +6,21 @@ env/
 __pycache__/
 *.py[cod]
 *$py.class
-
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+*.test
+*.out
+go.work
+go.work.sum
+*.swp
+*.swo
 # LibreOffice / OpenOffice 
 .~lock.*#
 .fuse_hidden*
+# For mac and windows
+.DS_Store
+Thumbs.db
