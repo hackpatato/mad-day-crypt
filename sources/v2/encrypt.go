@@ -50,6 +50,7 @@ func encrypts() {
 			fmt.Println("Nonce error:", err)
 			return
 		}
+		blockNonces = append(blockNonces, nonce)
 
 		encryptedChunk := make([]byte, chunkSize)
 		for j := 0; j < chunkSize; j++ {
@@ -103,7 +104,6 @@ func encrypts() {
 
 
 
-	// ===== DECRYPT ICIN GEREKLI CIKTI =====
 fmt.Printf("MasterKey: %s\n", MasterKey)
 fmt.Printf("p  (hex)            : %s\n", randomprime1.Text(16))
 fmt.Printf("q  (hex)            : %s\n", randomprime2.Text(16))
